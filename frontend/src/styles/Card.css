@@ -24,6 +24,7 @@
     inset: 0;
     display: flex;
     align-items: flex-end;
+    justify-content: flex-start;
     padding: 20px;
     background: linear-gradient(
       to top,
@@ -33,12 +34,13 @@
   }
   
   /* Accommodation title */
-  .card__title {
-    color: #ffffff;
-    font-size: 18px;
-    font-weight: 700;
-    margin: 0;
-  }
+.card__title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+  text-align: left;
+}
   .card-link {
   display: block;
   color: inherit;

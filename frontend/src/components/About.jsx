@@ -9,7 +9,6 @@ function About() {
       <Banner image="/src/assets/aboutBanner.svg">
       </Banner>
 
-      <h1>A propos</h1>
 
       {/* Display the information in reusable dropdowns */}
       <div className="about__collapses">

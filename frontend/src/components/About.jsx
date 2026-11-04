@@ -1,4 +1,5 @@
 import Banner from './Banner'
+import aboutBannerImage from '../assets/aboutBanner.svg'
 import Collapse from './Collapse'
 import '../styles/About.css'
 
@@ -6,7 +7,7 @@ function About() {
   return (
     <main className="about">
       {/* Display the banner with the About page image */}
-      <Banner image="/src/assets/aboutBanner.svg">
+      <Banner image={aboutBannerImage}>
       </Banner>
 
 

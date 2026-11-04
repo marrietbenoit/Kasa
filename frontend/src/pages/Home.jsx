@@ -1,12 +1,13 @@
 import logements from '../data/logements.json'
 import Banner from '../components/Banner'
+import bannerImage from '../assets/banner.svg'
 import Card from '../components/Card'
 
 function Home() {
   return (
     <main>
       {/* Display the banner with its title */}
-      <Banner image="/src/assets/banner.svg">
+   <Banner image={bannerImage}>
         <h1 className="banner__title">
           Chez vous, partout et ailleurs
         </h1>

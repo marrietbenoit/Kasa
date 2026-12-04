@@ -1,10 +1,20 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>frontend</title>
+  
+<!-- Preload the first accommodation cover -->
+<link
+  rel="preload"
+  as="image"
+  imagesrcset="/Kasa/images/covers/480/c67ab8a7.webp 480w, /Kasa/images/covers/800/c67ab8a7.webp 800w"
+  imagesizes="(max-width: 600px) calc(100vw - 40px), (max-width: 1024px) calc((100vw - 100px) / 2), 374px"
+  fetchpriority="high"
+/>
+    <meta name="description" content="Découvrez Kasa, une plateforme de location d'appartements entre particuliers. Explorez les logements, leurs équipements et trouvez votre prochain hébergement." />
+    <title>Kasa - Location de logements entre particuliers</title>
   </head>
   <body>
     <div id="root"></div>

@@ -7,7 +7,13 @@ import '../styles/Header.css';
 function Header() {
     return (
       <header>
-        <img src={logo} alt="Website logo" />
+        {/* Reserve space for the logo to prevent layout shifts */}
+<img
+  src={logo}
+  alt="Logo Kasa"
+  width="211"
+  height="68"
+/>
   
         <nav>
         <NavLink to="/">Accueil</NavLink>

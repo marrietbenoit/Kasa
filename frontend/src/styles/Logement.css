@@ -95,10 +95,10 @@
   color: #ff6060;
   font-size: 36px;
   font-weight: 500;
-  margin: 0 0 5px;
+  line-height: 1.2;
+  margin: 0 0 10px;
   letter-spacing: normal;
 }
-
 /* Accommodation location */
 .logement__location {
   color: #000000;

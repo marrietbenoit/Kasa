@@ -1,5 +1,5 @@
 import Banner from './Banner'
-import aboutBannerImage from '../assets/aboutBanner.svg'
+import aboutBannerImage from '../assets/aboutBanner.webp'
 import Collapse from './Collapse'
 import '../styles/About.css'
 

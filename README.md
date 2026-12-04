@@ -109,20 +109,30 @@ An additional optimisation phase was completed to improve loading times, visual 
 - Removed unsupported automatic dark mode
 - Verified code quality using Oxlint
 
-## Lighthouse Results
 
-The following results were achieved during local production-build testing.
+## Lighthouse Performance Results
+
+Final audits performed on the live production website on 4 December 2026.
 
 | Category | Desktop | Mobile |
-| --- | --- | --- |
-| Performance | 100 | 90 |
+|---|---:|---:|
+| Performance | 100 | 99 |
 | Accessibility | 100 | 100 |
 | Best Practices | 100 | 100 |
 | SEO | 100 | 100 |
 
-Mobile performance scores ranged between 89 and 90 during the final optimisation checks.
+### Desktop Audit
 
-These results represent local testing of the optimised application. Published results may vary depending on network conditions, hosting and the final image configuration.
+![Desktop Lighthouse results](screenshots/lighthouse-desktop.png)
+
+### Mobile Audit
+
+![Mobile Lighthouse results](screenshots/lighthouse-mobile.png)
+
+These results reflect the optimised production website deployed through GitHub Pages.
+
+Performance improvements include responsive WebP images, lazy loading, prioritised loading of the first accommodation cover, local font hosting and reduced layout shifts.
+
 
 ## Accessibility
 
@@ -155,6 +165,37 @@ The application was tested at the following viewport widths:
 
 
 ## Screenshots
+
+## Screenshots
+
+### Homepage — Desktop
+
+![Kasa desktop homepage](screenshots/homepage-desktop.webp)
+
+### Homepage — Mobile
+
+![Kasa mobile homepage](screenshots/homepage-mobile.webp)
+
+### Accommodation Details — Desktop
+
+![Accommodation details on desktop](screenshots/accommodation-desktop.webp)
+
+### Accommodation Details — Mobile
+
+![Accommodation details on mobile](screenshots/accommodation-mobile.webp)
+
+### About Page
+
+![Kasa About page](screenshots/about-desktop.webp)
+
+### Interactive Collapse Component
+
+![Expanded Collapse component](screenshots/collapse-open.webp)
+
+### Custom 404 Error Page
+
+![Kasa custom error page](screenshots/error-404.webp)
+
 
 ### Homepage — Desktop
 
